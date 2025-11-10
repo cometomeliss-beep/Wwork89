@@ -1,0 +1,174 @@
+/* Сброс стандартных стилей браузера */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Учитываем padding и border в ширине элемента */
+}
+
+/* Стили для body */
+body {
+    font-family: cursive, sans-serif; /* Шрифт */
+    font-size: 15pt;
+    line-height: 1.5; /* Межстрочный интервал */
+    color: rgb(8, 8, 8); /* Цвет текста */
+    background-color: #f6b5ff; /* Цвет фона */
+}
+
+/* Стили для класса container */
+.container {
+    max-width: 1200px; /* Максимальная ширина */
+    margin: 0 auto; /* Центрирование по горизонтали */
+    padding: 0 20px; /* Внутренние отступы слева и справа */
+}
+.header {
+    background-color: #ffa652;
+    color: black;
+    padding: 1rem 0;
+}
+.header .container {
+    display: flex; /* Включаем flexbox */
+    justify-content: space-between; /* Равномерное распределение по горизонтали */
+    align-items: center;
+}
+.logo {
+    font-size: 1.5rem; /* размер шрифта */
+    font-weight: bold; /* жирный шрифт */
+    color: #764ba2 ;
+}
+.nav {
+    display: flex;
+    gap: 32px; /* расстояние между элементами внутри flex-контейнера */
+}
+
+/* Псевдокласс :hover для эффектов при наведении */
+.nav-item{
+    cursor: pointer; /*  курсор мыши указатель (как на ссылках) */
+    padding: 0.5rem 2rem;
+    border-radius: 4px;
+    transition: background-color 0.4s;
+}
+.nav-item:hover {
+    background-color: #ff8929b4; /* Изменение фона при наведении */
+}
+.banner {
+    background: #764ba2 ; /* фон */
+    color: white;
+    padding: 1 rem;
+    text-align: center; /* выравнивание текста по центру */
+    margin: 1rem 0;
+    border-radius: 10px;
+}
+.banner-content h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.btn {
+    background-color: #fa7d35;
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.1rem;
+    margin: 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+
+.btn:hover {
+    background-color: #995200;
+}
+.instruction {
+    display: flex; /* включает Flexbox */
+    gap: 10rem; /* расстояние между элементами сетки */
+    text-align: center;
+    background-color:#764ba2;
+    padding: 1.5rem;
+    border-radius: 10px;
+}
+
+.instruction-card {
+    flex: 1 1 250px;
+    background: rgb(253, 209, 253);
+    border-radius: 10px;
+    padding: 1.5rem;
+    transition: transform 0.7s; /* плавное изменение */
+    min-width: 450px;
+}
+
+.instruction-card:hover {
+    transform: translateY(-5px); /* перемещение элемента на 5px вверх при наведении */
+    background-color: #fc934d;
+}
+.instruction-name {
+    font-size: 1.2rem;
+    font-weight: bold;
+    margin-bottom: 0.5rem;
+}
+.instruction-images {
+    width: 300px;
+    height: 200px;
+}
+.instruction-text{
+    font-size: 1.2rem;
+    margin-bottom: 0.5rem;
+}
+.instruction-but{
+    background-color: #f1c6ac;
+    color: black;
+    border: none;
+    padding: 15px 15px;
+    font-size: 1.1rem;
+    margin: 2rem;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.4s;
+}
+.instruction-but:hover{
+    background-color: #ffc579;
+}
+.otziv{
+    display: flex; /* включает Flexbox */
+    background-color:#764ba2;
+    padding: 1.5rem;
+    border-radius: 10px;
+    margin-top: 1rem;
+    color:white;
+}
+.otziv-card {
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.otziv-images{
+    width: 100px;
+    height: 75px;
+}
+.footer {
+    background-color: #ffa652;
+    color: black;
+    padding: 2rem 0;
+    margin-top: 3rem;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.social-links {
+    display: flex;
+    gap: 1rem;
+}
+
+.social-link {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    border-radius: 4px;
+    transition: background-color 0.4s;
+}
+.social-link:hover{
+    background-color: #ff8929b4;
+}
